@@ -1,0 +1,6 @@
+id: "custom.x_bridge"
+title: "X Bridge (no PC, no login)"
+description: "Read public X like normal over plain HTTPS via public mirror APIs, without a PC, login or browser: single posts (media/quotes/metrics), threads and replies with pagination, profiles, with-replies, media, followers/following, keyword and user search, trends, public lists, route doctor, and watch diff detection for threads/profiles/search."
+include_in_prompt: false
+require_auth: false
+aliases: ["x-bridge", "X bridge", "Twitter reader", "X読み取りブリッジ"]
